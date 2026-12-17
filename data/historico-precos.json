@@ -1295,6 +1295,54 @@
       "is_promo": false,
       "discount_pct": null,
       "note": "Mesmo anúncio, R$19,70 confirmado hoje (mesma faixa de instabilidade com R$14,90 e R$16,70 vista desde 18/09)."
+    },
+    {
+      "date": "2026-12-17",
+      "material_id": "filamento_pla",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Lacuna de monitoramento: sessão ficou indisponível e os disparos diários de 08/10 a 21/10/2026 (14 dias) não puderam ser processados em tempo real. Não há preço retroativo confiável para preencher esse período — nenhum valor foi inventado. A partir de hoje (17/12/2026), esta rotina passa a focar em Shopee + detecção de promoção qualificada (qualquer fonte), já que o Mercado Livre agora é coberto automaticamente pelo motor scripts/collect-prices.mjs (workflow collect-prices.yml, dados em data/precos.json) deste mesmo repositório."
+    },
+    {
+      "date": "2026-12-17",
+      "material_id": "filamento_petg",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Lacuna de monitoramento: sessão ficou indisponível e os disparos diários de 08/10 a 21/10/2026 (14 dias) não puderam ser processados em tempo real. Não há preço retroativo confiável para preencher esse período — nenhum valor foi inventado. A partir de hoje (17/12/2026), esta rotina passa a focar em Shopee + detecção de promoção qualificada (qualquer fonte), já que o Mercado Livre agora é coberto automaticamente pelo motor scripts/collect-prices.mjs (workflow collect-prices.yml, dados em data/precos.json) deste mesmo repositório."
+    },
+    {
+      "date": "2026-12-17",
+      "material_id": "papelao",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Lacuna de monitoramento: sessão ficou indisponível e os disparos diários de 08/10 a 21/10/2026 (14 dias) não puderam ser processados em tempo real. Não há preço retroativo confiável para preencher esse período — nenhum valor foi inventado. A partir de hoje (17/12/2026), esta rotina passa a focar em Shopee + detecção de promoção qualificada (qualquer fonte), já que o Mercado Livre agora é coberto automaticamente pelo motor scripts/collect-prices.mjs (workflow collect-prices.yml, dados em data/precos.json) deste mesmo repositório."
+    },
+    {
+      "date": "2026-12-17",
+      "material_id": "plastico_bolha",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Lacuna de monitoramento: sessão ficou indisponível e os disparos diários de 08/10 a 21/10/2026 (14 dias) não puderam ser processados em tempo real. Não há preço retroativo confiável para preencher esse período — nenhum valor foi inventado. A partir de hoje (17/12/2026), esta rotina passa a focar em Shopee + detecção de promoção qualificada (qualquer fonte), já que o Mercado Livre agora é coberto automaticamente pelo motor scripts/collect-prices.mjs (workflow collect-prices.yml, dados em data/precos.json) deste mesmo repositório."
     }
   ]
 }
