@@ -1343,6 +1343,54 @@
       "is_promo": false,
       "discount_pct": null,
       "note": "Lacuna de monitoramento: sessão ficou indisponível e os disparos diários de 08/10 a 21/10/2026 (14 dias) não puderam ser processados em tempo real. Não há preço retroativo confiável para preencher esse período — nenhum valor foi inventado. A partir de hoje (17/12/2026), esta rotina passa a focar em Shopee + detecção de promoção qualificada (qualquer fonte), já que o Mercado Livre agora é coberto automaticamente pelo motor scripts/collect-prices.mjs (workflow collect-prices.yml, dados em data/precos.json) deste mesmo repositório."
+    },
+    {
+      "date": "2026-12-18",
+      "material_id": "filamento_pla",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Buscas em Shopee hoje não confirmaram anúncio específico (URL + marca de referência + preço) ainda ativo: resultados vieram majoritariamente de agregadores de ofertas (escorregaopreco/melhoraopreco) sem data confiável, ou de outras lojas (Mercado Livre, KaBuM, Magazine Luiza, Terabyte) fora do escopo desta busca. Voolt3D aparece em agregadores de Shopee (ex: Kit PLA Velvet ~R$124,90) mas sem data/confirmação de vigência hoje."
+    },
+    {
+      "date": "2026-12-18",
+      "material_id": "filamento_petg",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Buscas em Shopee hoje não confirmaram anúncio específico (URL + marca de referência + preço) ainda ativo: resultados vieram majoritariamente de agregadores de ofertas (escorregaopreco/melhoraopreco) sem data confiável, ou de outras lojas (Mercado Livre, KaBuM, Magazine Luiza, Terabyte) fora do escopo desta busca. Creality aparece via agregador citando venda pela Shopee (~R$95,61), mas a página tem meses/mais de 1 ano e não pôde ser confirmada como vigente hoje."
+    },
+    {
+      "date": "2026-12-18",
+      "material_id": "papelao",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Buscas em Shopee hoje não confirmaram anúncio específico (URL + marca de referência + preço) ainda ativo: resultados vieram majoritariamente de agregadores de ofertas (escorregaopreco/melhoraopreco) sem data confiável, ou de outras lojas (Mercado Livre, KaBuM, Magazine Luiza, Terabyte) fora do escopo desta busca. Nenhum anúncio de Officepack, Milênio Embalagens, Fenix Paper, Conarte ou Clear Embalagens apareceu na Shopee nas buscas de hoje."
+    },
+    {
+      "date": "2026-12-18",
+      "material_id": "plastico_bolha",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Buscas em Shopee hoje não confirmaram anúncio específico (URL + marca de referência + preço) ainda ativo: resultados vieram majoritariamente de agregadores de ofertas (escorregaopreco/melhoraopreco) sem data confiável, ou de outras lojas (Mercado Livre, KaBuM, Magazine Luiza, Terabyte) fora do escopo desta busca. Nenhum anúncio de Atco, Vinipack, Bag Brasil ou MN Plast apareceu na Shopee nas buscas de hoje; Atco aparece vendido em outras lojas (ex: Loja do Mecânico), fora do escopo desta busca."
     }
   ]
 }
