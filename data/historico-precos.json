@@ -1439,6 +1439,54 @@
       "is_promo": false,
       "discount_pct": null,
       "note": "Busca Shopee hoje (site:shopee.com.br) não indexou nenhuma página de produto da Shopee para as marcas de referência deste material — todos os resultados vieram de outras lojas (Mercado Livre, Terabyte, KaBuM, Casas Bahia, Magazine Luiza, Telhanorte, Loja do Mecânico) ou de agregadores sem marca confirmada. Nenhuma promoção qualificada (≥25% em anúncio específico) encontrada hoje."
+    },
+    {
+      "date": "2026-12-20",
+      "material_id": "filamento_pla",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca de hoje (Shopee + marcas de referência) não retornou anúncio específico da Shopee para nenhuma marca de referência deste material — resultados vieram de Mercado Livre, KaBuM, Casas Bahia, Loja do Mecânico e agregadores de oferta sem marca confirmada ou com preço condicionado a cupom/QR code não verificável. Nenhuma promoção qualificada (≥25% em anúncio específico e vigente) encontrada hoje."
+    },
+    {
+      "date": "2026-12-20",
+      "material_id": "filamento_petg",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca de hoje (Shopee + marcas de referência) não retornou anúncio específico da Shopee para nenhuma marca de referência deste material — resultados vieram de Mercado Livre, KaBuM, Casas Bahia, Loja do Mecânico e agregadores de oferta sem marca confirmada ou com preço condicionado a cupom/QR code não verificável. Nenhuma promoção qualificada (≥25% em anúncio específico e vigente) encontrada hoje."
+    },
+    {
+      "date": "2026-12-20",
+      "material_id": "papelao",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca de hoje (Shopee + marcas de referência) não retornou anúncio específico da Shopee para nenhuma marca de referência deste material — resultados vieram de Mercado Livre, KaBuM, Casas Bahia, Loja do Mecânico e agregadores de oferta sem marca confirmada ou com preço condicionado a cupom/QR code não verificável. Nenhuma promoção qualificada (≥25% em anúncio específico e vigente) encontrada hoje."
+    },
+    {
+      "date": "2026-12-20",
+      "material_id": "plastico_bolha",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca de hoje (Shopee + marcas de referência) não retornou anúncio específico da Shopee para nenhuma marca de referência deste material — resultados vieram de Mercado Livre, KaBuM, Casas Bahia, Loja do Mecânico e agregadores de oferta sem marca confirmada ou com preço condicionado a cupom/QR code não verificável. Nenhuma promoção qualificada (≥25% em anúncio específico e vigente) encontrada hoje."
     }
   ]
 }
