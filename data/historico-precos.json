@@ -1487,6 +1487,54 @@
       "is_promo": false,
       "discount_pct": null,
       "note": "Busca de hoje (Shopee + marcas de referência) não retornou anúncio específico da Shopee para nenhuma marca de referência deste material — resultados vieram de Mercado Livre, KaBuM, Casas Bahia, Loja do Mecânico e agregadores de oferta sem marca confirmada ou com preço condicionado a cupom/QR code não verificável. Nenhuma promoção qualificada (≥25% em anúncio específico e vigente) encontrada hoje."
+    },
+    {
+      "date": "2026-12-21",
+      "material_id": "filamento_pla",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje (3D Fila, GTMax3D e demais marcas de referência) não retornou nenhum anúncio da Shopee com marca confirmada e preço atual — resultados vieram de Mercado Livre, KaBuM, Casas Bahia, Extra e Terabyte. Um agregador de ofertas Shopee (escorregaopreco.com.br) mostrou um kit de 3x1kg PLA preto a R$329,70, mas sem marca de referência confirmada e sem data de captura verificável, por isso não foi usado como preço. Nenhuma promoção qualificada (≥25% em anúncio específico e vigente) encontrada hoje."
+    },
+    {
+      "date": "2026-12-21",
+      "material_id": "filamento_petg",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje (Voolt3D, Bambu Lab e demais marcas de referência) não indexou nenhuma página de produto da Shopee — resultados vieram de Terabyte, Magazine Luiza, Mercado Livre, KaBuM e Pelando. Um post do Pelando citando cupom Shopee para Voolt3D estava marcado como expirado. Nenhuma promoção qualificada (≥25% em anúncio específico e vigente) encontrada hoje."
+    },
+    {
+      "date": "2026-12-21",
+      "material_id": "papelao",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje não encontrou nenhum anúncio das marcas de referência (Milênio Embalagens, Fenix Paper, Conarte, Officepack, Clear Embalagens) — nem na Shopee nem em outras lojas. Resultados foram caixas genéricas sem marca em agregadores (escorregaopreco.com.br, melhoraopreco.com.br) e no Mercado Livre. Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-21",
+      "material_id": "plastico_bolha",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje não encontrou nenhum anúncio das marcas de referência (Vinipack, Bag Brasil, Atco, MN Plast) — nem na Shopee nem em outras lojas. Resultados foram rolos genéricos de plástico bolha sem marca confirmada em agregadores de ofertas Shopee e no Mercado Livre/Magazine Luiza. Nenhuma promoção qualificada encontrada hoje."
     }
   ]
 }
