@@ -1679,6 +1679,54 @@
       "is_promo": false,
       "discount_pct": null,
       "note": "Busca Shopee hoje encontrou menção a Atco apenas em loja de ferramentas (sem preço) e nenhuma menção a Bag Brasil, Vinipack ou MN Plast. Resultados de Shopee vieram de agregadores com preços de mais de 2 anos atrás, sem marca confirmada. Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-25",
+      "material_id": "filamento_pla",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje (Creality, eSUN) não encontrou página de produto da Shopee — resultados vieram de TerabyteShop, Mercado Livre e agregadores (kit 3x1kg PLA preto a R$329,70, sem data/marca confirmada). Nenhuma promoção qualificada (≥25% em anúncio específico, na Shopee ou site oficial do fabricante, vigente) encontrada hoje."
+    },
+    {
+      "date": "2026-12-25",
+      "material_id": "filamento_petg",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje (Bambu Lab, 3D Fila) não retornou nenhuma página da Shopee. A TerabyteShop (revendedor comum, não site oficial do fabricante) mostra PETG HF Bambu Lab com descontos de 31% a 35% (ex: de R16,45 por R39,99), mas por não ser Shopee nem canal oficial da marca, não foi registrado como promoção qualificada conforme escopo da rotina. Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-25",
+      "material_id": "papelao",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje não encontrou nenhum anúncio de Conarte ou Clear Embalagens — nem na Shopee nem em outras lojas. Resultados foram caixas genéricas sem marca em agregador (melhoraopreco.com.br) e Mercado Livre. Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-25",
+      "material_id": "plastico_bolha",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje não encontrou MN Plast nem Vinipack em nenhuma loja. Resultados de Shopee vieram de agregadores com rolos genéricos sem marca confirmada. Nenhuma promoção qualificada encontrada hoje."
     }
   ]
 }
