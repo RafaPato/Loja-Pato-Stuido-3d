@@ -1727,6 +1727,54 @@
       "is_promo": false,
       "discount_pct": null,
       "note": "Busca Shopee hoje não encontrou MN Plast nem Vinipack em nenhuma loja. Resultados de Shopee vieram de agregadores com rolos genéricos sem marca confirmada. Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-26",
+      "material_id": "filamento_pla",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje (SunLu, GTMax3D) não retornou página de produto da Shopee — apenas o blog institucional da Shopee (sem produto/preço) e Mercado Livre. SunLu só aparece com preço em USD na loja oficial internacional, não comparável a mercado brasileiro. Nenhuma promoção qualificada (≥25% em anúncio específico, na Shopee ou site oficial do fabricante, vigente) encontrada hoje."
+    },
+    {
+      "date": "2026-12-26",
+      "material_id": "filamento_petg",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje (eSUN, Creality) encontrou uma referência a ofertas Shopee no KaBuM (CR-PETG ~R$74-96) mas com datas indicando meses/anos atrás, sem confirmação de vigência hoje — não registrado. eSUN não teve nenhum resultado de PETG na Shopee. Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-26",
+      "material_id": "papelao",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje não encontrou nenhum anúncio de Fenix Paper ou Milênio Embalagens — nem na Shopee nem em outras lojas. Resultados foram caixas genéricas sem marca em agregador (melhoraopreco.com.br). Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-26",
+      "material_id": "plastico_bolha",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje encontrou Bag Brasil apenas na Telhanorte (20% no Pix, abaixo do limiar de 25% e não é Shopee) e Atco apenas na Loja do Mecânico sem preço. Resultados de Shopee vieram de agregadores sem marca confirmada. Nenhuma promoção qualificada encontrada hoje."
     }
   ]
 }
