@@ -1823,6 +1823,54 @@
       "is_promo": false,
       "discount_pct": null,
       "note": "Busca Shopee hoje não encontrou Vinipack nem MN Plast em nenhuma loja. Resultados de Shopee vieram de agregadores com rolos genéricos sem marca confirmada. Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-28",
+      "material_id": "filamento_pla",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje (GTMax3D, eSUN) não retornou página de produto da Shopee — resultados vieram de Mercado Livre e TerabyteShop (eSUN branco de R$125,80 por R$84,90, 33% off, banner \"Cyber Week\" sem data clara de vigência, loja não é Shopee nem canal oficial do fabricante). Nenhuma promoção qualificada (≥25% em anúncio específico, na Shopee ou site oficial do fabricante, vigente) encontrada hoje."
+    },
+    {
+      "date": "2026-12-28",
+      "material_id": "filamento_petg",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje (Bambu Lab, Voolt3D) não encontrou página da Shopee — TerabyteShop (revendedor comum) mostra PETG Bambu Lab com 33% off, mas não é Shopee nem canal oficial da marca. O único resultado de Shopee (Pelando, Voolt3D) segue marcado como expirado. Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-28",
+      "material_id": "papelao",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje não encontrou nenhum anúncio de Milênio Embalagens ou Conarte — nem na Shopee nem em outras lojas. Resultados foram caixas genéricas sem marca em agregador (melhoraopreco.com.br). Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-28",
+      "material_id": "plastico_bolha",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje encontrou Atco apenas na Telhanorte (R$24,40, sem indicação de desconto ≥25%) e nenhum resultado para MN Plast. Resultados de Shopee vieram de agregadores sem marca confirmada. Nenhuma promoção qualificada encontrada hoje."
     }
   ]
 }
