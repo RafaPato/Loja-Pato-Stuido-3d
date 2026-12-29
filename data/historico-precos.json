@@ -1871,6 +1871,54 @@
       "is_promo": false,
       "discount_pct": null,
       "note": "Busca Shopee hoje encontrou Atco apenas na Telhanorte (R$24,40, sem indicação de desconto ≥25%) e nenhum resultado para MN Plast. Resultados de Shopee vieram de agregadores sem marca confirmada. Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-29",
+      "material_id": "filamento_pla",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje (3D Fila, SunLu) não encontrou página de produto da Shopee — resultados vieram de Mercado Livre (3D Fila oficial, R$149,90, sem desconto indicado), loja oficial SunLu (preço internacional) e agregadores sem marca de referência confirmada. Nenhuma promoção qualificada (≥25% em anúncio específico, na Shopee ou site oficial do fabricante, vigente) encontrada hoje."
+    },
+    {
+      "date": "2026-12-29",
+      "material_id": "filamento_petg",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje (GTMax3D, Creality) encontrou um agregador citando PETG Creality na Shopee (~R$74-95) mas com datas de meses atrás, sem confirmação de vigência hoje. GTMax3D não teve nenhum resultado de PETG. Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-29",
+      "material_id": "papelao",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje não encontrou nenhum anúncio de Fenix Paper ou Clear Embalagens — nem na Shopee nem em outras lojas. Resultados foram caixas genéricas sem marca em agregador (melhoraopreco.com.br). Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-29",
+      "material_id": "plastico_bolha",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje não encontrou Vinipack em nenhuma loja; Bag Brasil apareceu apenas na Telhanorte (sem desconto indicado). Resultados de Shopee vieram de agregadores sem marca confirmada. Nenhuma promoção qualificada encontrada hoje."
     }
   ]
 }
