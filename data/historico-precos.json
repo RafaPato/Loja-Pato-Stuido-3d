@@ -1919,6 +1919,54 @@
       "is_promo": false,
       "discount_pct": null,
       "note": "Busca Shopee hoje não encontrou Vinipack em nenhuma loja; Bag Brasil apareceu apenas na Telhanorte (sem desconto indicado). Resultados de Shopee vieram de agregadores sem marca confirmada. Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-30",
+      "material_id": "filamento_pla",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje (Creality, Bambu Lab) não retornou página de produto da Shopee — resultados vieram de TerabyteShop e Casas Bahia (revendedores comuns, não Shopee nem canal oficial do fabricante) com descontos de 28-45% no PLA Lite Bambu Lab, e Promobit (Mercado Livre). Nenhuma promoção qualificada (≥25% em anúncio específico, na Shopee ou site oficial do fabricante, vigente) encontrada hoje."
+    },
+    {
+      "date": "2026-12-30",
+      "material_id": "filamento_petg",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje (Voolt3D, 3D Fila) não encontrou página da Shopee — o único resultado de Shopee (Pelando, Voolt3D) segue marcado como expirado e sem tipo de material confirmado. Resultados de PETG vieram de Mercado Livre. Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-30",
+      "material_id": "papelao",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje não encontrou nenhum anúncio de Officepack ou Conarte — nem na Shopee nem em outras lojas. Resultados foram caixas genéricas sem marca em agregador (melhoraopreco.com.br). Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-30",
+      "material_id": "plastico_bolha",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje não encontrou Atco nem MN Plast em nenhuma loja. Resultados de Shopee vieram de agregadores com rolos genéricos sem marca confirmada. Nenhuma promoção qualificada encontrada hoje."
     }
   ]
 }
