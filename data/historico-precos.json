@@ -1967,6 +1967,54 @@
       "is_promo": false,
       "discount_pct": null,
       "note": "Busca Shopee hoje não encontrou Atco nem MN Plast em nenhuma loja. Resultados de Shopee vieram de agregadores com rolos genéricos sem marca confirmada. Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-31",
+      "material_id": "filamento_pla",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje (eSUN, GTMax3D) não retornou página de produto da Shopee — resultados vieram de TerabyteShop (banner \"Cyber Week\" sem data clara) e Mercado Livre. GTMax3D não teve preço/promoção em nenhuma fonte. Nenhuma promoção qualificada (≥25% em anúncio específico, na Shopee ou site oficial do fabricante, vigente) encontrada hoje."
+    },
+    {
+      "date": "2026-12-31",
+      "material_id": "filamento_petg",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje (SunLu, Creality) encontrou agregador citando CR-PETG Creality na Shopee (~R$74-96) com data \"há X meses\", sem confirmação de vigência hoje — não registrado. Loja oficial SunLu mostra desconto de 54% mas em USD, loja internacional, não comparável a Shopee/mercado brasileiro. Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-31",
+      "material_id": "papelao",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje não encontrou nenhum anúncio de Milênio Embalagens ou Fenix Paper — nem na Shopee nem em outras lojas. Resultados foram caixas genéricas sem marca em agregador (melhoraopreco.com.br). Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2026-12-31",
+      "material_id": "plastico_bolha",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje não encontrou Vinipack nem Bag Brasil em nenhuma loja. Resultados de Shopee vieram de agregadores com rolos genéricos sem marca confirmada. Nenhuma promoção qualificada encontrada hoje."
     }
   ]
 }
