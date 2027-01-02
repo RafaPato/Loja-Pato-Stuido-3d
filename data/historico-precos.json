@@ -2063,6 +2063,54 @@
       "is_promo": false,
       "discount_pct": null,
       "note": "Busca Shopee hoje encontrou Atco apenas na Telhanorte e Loja do Mecânico (sem desconto ≥25% indicado) e nenhum resultado para MN Plast. Resultados de Shopee vieram de agregadores sem marca confirmada. Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2027-01-02",
+      "material_id": "filamento_pla",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje (GTMax3D, Bambu Lab) não retornou página de produto da Shopee — resultados vieram de TerabyteShop, Casas Bahia e Mercado Livre (revendedores comuns, não Shopee nem canal oficial do fabricante) com descontos no PLA Lite/Basic Bambu Lab. GTMax3D não teve preço em nenhuma fonte. Nenhuma promoção qualificada (≥25% em anúncio específico, na Shopee ou site oficial do fabricante, vigente) encontrada hoje."
+    },
+    {
+      "date": "2027-01-02",
+      "material_id": "filamento_petg",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje (Voolt3D, SunLu) não encontrou página da Shopee — o único resultado de Shopee (Pelando, Voolt3D R$70,66) segue sendo de uma promoção pontual já encerrada. Voolt3D no Mercado Livre mostra 18% off (abaixo do limiar de 25%). SunLu só aparece na loja oficial internacional (USD). Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2027-01-02",
+      "material_id": "papelao",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje não encontrou nenhum anúncio de Milênio Embalagens ou Conarte — nem na Shopee nem em outras lojas. Resultados foram caixas genéricas sem marca em agregador (melhoraopreco.com.br, escorregaopreco.com.br). Nenhuma promoção qualificada encontrada hoje."
+    },
+    {
+      "date": "2027-01-02",
+      "material_id": "plastico_bolha",
+      "brand": null,
+      "product": null,
+      "price_cents": null,
+      "source_url": null,
+      "store": null,
+      "is_promo": false,
+      "discount_pct": null,
+      "note": "Busca Shopee hoje não encontrou Vinipack nem Bag Brasil em nenhuma loja. Resultados de Shopee vieram de agregadores com rolos genéricos sem marca confirmada. Nenhuma promoção qualificada encontrada hoje."
     }
   ]
 }
